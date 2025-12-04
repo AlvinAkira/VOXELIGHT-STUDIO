@@ -29,12 +29,12 @@
             <img src="https://i.ibb.co/Bw2vzpW/logo.png" class="h-10" />
 
             <nav class="hidden md:flex space-x-8 text-sm font-medium">
-                <a href="#" class="text-blue-700">Home</a>
-                <a href="#">Tentang Kami</a>
-                <a href="#">Layanan</a>
+                <a href="{{ route('home') }}" class="text-blue-700">Home</a>
+                <a href="{{ route('tentang') }}">Tentang Kami</a>
+                <a href="{{ route('layananweb') }}">Layanan</a>
                 <a href="#">Portofolio</a>
                 <a href="#">Blog</a>
-                <a href="#">Kontak</a>
+                <a href="{{ route('kontak') }}">Kontak</a>
             </nav>
 
             <i class="bi bi-search text-xl text-gray-700"></i>
