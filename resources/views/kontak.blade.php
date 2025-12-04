@@ -21,30 +21,11 @@
         }
     </script>
 </head>
-
+@extends('layouts.app')
+@section('content')
 <body class="bg-white text-gray-900">
-
-    <header class="fixed top-0 w-full bg-white shadow z-50">
-        <div class="max-w-7xl mx-auto flex items-center justify-between py-3 px-6">
-            <img src="https://i.ibb.co/Bw2vzpW/logo.png" class="h-10" />
-
-            <nav class="hidden md:flex space-x-8 text-sm font-medium">
-                <a href="{{ route('home') }}" >Home</a>
-                <a href="{{ route('tentang') }}">Tentang Kami</a>
-                <a href="{{ route('layananweb') }}">Layanan</a>
-                <a href="#">Portofolio</a>
-                <a href="#">Blog</a>
-                <a href="{{ route('kontak') }}"class="text-blue-700">Kontak</a>
-            </nav>
-
-            <i class="bi bi-search text-xl text-gray-700"></i>
-        </div>
-    </header>
-
     <!-- SPACER BIAR TIDAK KETUTUP NAVBAR -->
-    <div class="h-24"></div>
-
-    <section class="py-10 bg-[#f5f7fc]">
+    <section class="py-10 bg-[#f5f7fc] pt-20">
         <div class="max-w-7xl mx-auto px-6">
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -159,66 +140,7 @@
 
         </div>
     </section>
-
-    
-
-
-
-    <footer class="bg-[#0D1B68] text-white py-5">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6 mt-5">
-
-            <div>
-                <img src="https://i.ibb.co/Bw2vzpW/logo.png" class="h-16 mb-1" />
-                <h3 class="font-semibold text-lg mb-3">Kontak Kami</h3>
-
-                <p class="flex items-center mb-2 text-sm">
-                    <i class="bi bi-telephone-fill mr-2"></i> +62 812-3456-7890
-                </p>
-                <p class="flex items-center mb-2 text-sm">
-                    <i class="bi bi-envelope-fill mr-2"></i> support@voxelightstudio.com
-                </p>
-                <p class="flex items-center text-sm">
-                    <i class="bi bi-geo-alt-fill mr-2"></i> Jakarta, Indonesia
-                </p>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Layanan</h3>
-                <ul class="space-y-2 text-sm text-gray-200">
-                    <li>Jasa Pembuatan Website</li>
-                    <li>SEO Optimization</li>
-                    <li>Branding Design</li>
-                    <li>Management Iklan</li>
-                </ul>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Paket Website</h3>
-                <ul class="space-y-2 text-sm text-gray-200">
-                    <li>Paket Silver</li>
-                    <li>Paket Gold</li>
-                    <li>Paket Platinum</li>
-                    <li>Paket Custom</li>
-                </ul>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Ikuti Kami</h3>
-                <div class="flex space-x-4 text-2xl">
-                    <i class="bi bi-facebook cursor-pointer hover:text-blue-300"></i>
-                    <i class="bi bi-instagram cursor-pointer hover:text-pink-300"></i>
-                    <i class="bi bi-tiktok cursor-pointer hover:text-gray-300"></i>
-                    <i class="bi bi-youtube cursor-pointer hover:text-red-400"></i>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="text-center text-sm text-gray-300 mt-10 pt-6 border-t border-gray-600">
-            © 2025 VOXELIGHT STUDIO — All Rights Reserved.
-        </div>
-    </footer>
-
+@endsection
 </body>
 
 </html>

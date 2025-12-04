@@ -21,32 +21,16 @@
         }
     </script>
 </head>
+@extends('layouts.app')
+@section('content')
 
 <body class="bg-white text-gray-900">
 
-    <header class="fixed top-0 w-full bg-white shadow z-50">
-        <div class="max-w-7xl mx-auto flex items-center justify-between py-3 px-6">
-            <img src="https://i.ibb.co/Bw2vzpW/logo.png" class="h-10" />
+    <div class="h-22"></div>
 
-            <nav class="hidden md:flex space-x-8 text-sm font-medium">
-                <a href="{{ route('home') }}" class="text-blue-700">Home</a>
-                <a href="{{ route('tentang') }}">Tentang Kami</a>
-                <a href="{{ route('layananweb') }}">Layanan</a>
-                <a href="#">Portofolio</a>
-                <a href="#">Blog</a>
-                <a href="{{ route('kontak') }}">Kontak</a>
-            </nav>
+    <section class="w-full bg-white relative overflow-hidden py-20"> <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 px-6 items-center">
 
-            <i class="bi bi-search text-xl text-gray-700"></i>
-        </div>
-    </header>
-
-    <div class="h-24"></div>
-
-    <section class="w-full bg-white relative overflow-hidden py-0">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 px-6 items-center">
-
-            <div class="p-4 bg-gray-50 rounded-2xl shadow-xl">
+            <div id="hero-image" class="p-4 bg-gray-50 rounded-2xl shadow-xl opacity-0">
                 <img
                     src="https://i.ibb.co/C2hny1T/laptop.jpg"
                     alt="Laptop Web Design"
@@ -55,18 +39,18 @@
 
             <div class="space-y-6">
 
-                <p class="text-xl font-medium text-blue-600">Layanan Digital Terbaik</p>
+                <p id="intro-text" class="text-xl font-medium text-blue-600 opacity-0 transform translate-y-8">Layanan Digital Terbaik</p>
 
-                <h1 class="text-5xl md:text-6xl font-extrabold leading-tight text-gray-900">
+                <h1 id="heading" class="text-5xl md:text-6xl font-extrabold leading-tight text-gray-900 opacity-0 transform translate-y-8">
                     <span class="text-yellow-400">VOXE</span><span class="text-blue-700">LIGHT</span> STUDIO
                 </h1>
 
-                <p class="text-3xl font-light leading-snug text-gray-700 border-l-4 border-blue-500 pl-4">
+                <p id="paragraph" class="text-3xl font-light leading-snug text-gray-700 border-l-4 border-blue-500 pl-4 opacity-0 transform translate-y-8">
                     Kami hadir untuk meningkatkan visibilitas bisnis Anda dengan <span class="font-extrabold text-yellow-500">Jasa Pembuatan Website</span> dan <span class="font-extrabold text-blue-600">SEO Bergaransi</span> yang terdepan.
                 </p>
 
                 <div class="pt-4">
-                    <button class="bg-blue-600 text-white text-lg font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-blue-700 transition duration-300">
+                    <button id="cta-button" class="bg-blue-600 text-white text-lg font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-blue-700 transition duration-300 opacity-0 transform translate-y-8">
                         Konsultasi Gratis →
                     </button>
                 </div>
@@ -76,198 +60,193 @@
     </section>
 
     <section class="w-full bg-[#F4F7FC] py-20">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 px-6">
+    <div id="stats-section" class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 px-6">
 
-            <div class="space-y-12">
+        <div class="space-y-12">
 
-                <div>
-                    <div class="flex items-center space-x-4">
-                        <img src="https://i.ibb.co/6HDrMmk/icon.png" class="w-14 h-14" />
-                        <div>
-                            <h3 class="text-3xl font-bold">1000+</h3>
-                            <p class="text-blue-600 font-semibold">Klien Kami</p>
-                        </div>
+            <div id="stat-1">
+                <div class="flex items-center space-x-4">
+                    <img src="https://i.ibb.co/6HDrMmk/icon.png" class="w-14 h-14" />
+                    <div>
+                        <h3 class="text-3xl font-bold"><span class="stat-number" data-target="1000">0</span>+</h3>
+                        <p class="text-blue-600 font-semibold">Klien Kami</p>
                     </div>
-                    <p class="text-gray-600 text-sm mt-2">Dalam 6 Bulan Pertama</p>
-                    <hr class="border-gray-300 mt-5">
                 </div>
-
-                <div>
-                    <div class="flex items-center space-x-4">
-                        <img src="https://i.ibb.co/5FzCycQ/loader.png" class="w-14 h-14" />
-                        <div>
-                            <h3 class="text-3xl font-bold">100%</h3>
-                            <p class="text-blue-600 font-semibold">Satisfaction</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 text-sm mt-2">Fokus pada hasil nyata yang meningkatkan penjualan.</p>
-                    <hr class="border-gray-300 mt-5">
-                </div>
-
-                <div>
-                    <div class="flex items-center space-x-4">
-                        <img src="https://i.ibb.co/4NfdLpL/modern.png" class="w-14 h-14" />
-                        <div>
-                            <h3 class="text-3xl font-bold">Modern</h3>
-                            <p class="text-blue-600 font-semibold">Desain</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 text-sm mt-2">Selalu up-to-date dengan tren digital terbaru.</p>
-                    <hr class="border-gray-300 mt-5">
-                </div>
-
+                <p class="text-gray-600 text-sm mt-2">Dalam 6 Bulan Pertama</p>
+                <hr class="border-gray-300 mt-5">
             </div>
 
-            <div class="flex flex-col items-center">
-                <img src="https://i.ibb.co/jbdq3zY/webdesign.jpg" class="rounded-lg shadow-md mb-6" />
-                <p class="text-gray-700 leading-relaxed text-md">
-                    VOXELIGHT STUDIO bergerak di bidang jasa pembuatan website, yang berfokus pada memberikan
-                    solusi digital modern untuk kebutuhan bisnis. Berdiri sejak 6 bulan yang lalu, PT EDA telah
-                    melayani lebih dari 1.000 pelanggan di seluruh Indonesia.
+            <div id="stat-2">
+                <div class="flex items-center space-x-4">
+                    <img src="https://i.ibb.co/5FzCycQ/loader.png" class="w-14 h-14" />
+                    <div>
+                        <h3 class="text-3xl font-bold"><span class="stat-number" data-target="100">0</span>%</h3>
+                        <p class="text-blue-600 font-semibold">Satisfaction</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 text-sm mt-2">Fokus pada hasil nyata yang meningkatkan penjualan.</p>
+                <hr class="border-gray-300 mt-5">
+            </div>
+
+            <div id="stat-3">
+                <div class="flex items-center space-x-4">
+                    <img src="https://i.ibb.co/4NfdLpL/modern.png" class="w-14 h-14" />
+                    <div>
+                        <h3 class="text-3xl font-bold">Modern</h3>
+                        <p class="text-blue-600 font-semibold">Desain</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 text-sm mt-2">Selalu up-to-date dengan tren digital terbaru.</p>
+                <hr class="border-gray-300 mt-5">
+            </div>
+
+        </div>
+
+        <div class="flex flex-col items-center">
+            <img id="center-image" src="https://i.ibb.co/jbdq3zY/webdesign.jpg" class="rounded-lg shadow-md mb-6" />
+            <p id="center-text" class="text-gray-700 leading-relaxed text-md">
+                VOXELIGHT STUDIO bergerak di bidang jasa pembuatan website, yang berfokus pada memberikan
+                solusi digital modern untuk kebutuhan bisnis. Berdiri sejak 6 bulan yang lalu, PT EDA telah
+                melayani lebih dari 1.000 pelanggan di seluruh Indonesia.
+            </p>
+        </div>
+
+        <div>
+            <img id="side-image" src="https://i.ibb.co/6g6qK7B/laptop2.jpg" class="rounded-xl shadow-lg w-full" />
+        </div>
+
+    </div>
+</section>
+
+    <section class="bg-custom-darkblue text-white py-20 relative overflow-hidden" style="background: linear-gradient(357deg,rgba(48, 45, 207, 1) 0%, rgba(12, 12, 128, 1) 0%, rgba(59, 59, 247, 1) 100%);">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+
+            <div id="image-container" class="order-2 lg:order-1 flex justify-center lg:justify-start opacity-0">
+                <img id="image-mockup" src="https://i.ibb.co/T4XyYVw/Capture-mockup.png" alt="Web Development Illustration" class="w-full max-w-lg h-auto" />
+            </div>
+
+            <div class="order-1 lg:order-2 text-center lg:text-left space-y-4 pt-10 lg:pt-0">
+                <h2 id="title-text" class="text-4xl md:text-5xl font-extrabold leading-tight opacity-0">
+                    VOXELIGHT STUDIO
+                </h2>
+                <p id="desc-text" class="text-lg font-light leading-relaxed opacity-0">
+                    "Jasa pembuatan website profesional yang melayani area Jakarta, Surabaya, Sidoarjo, Bandung, Malang, Depok, Bekasi, Tangerang, Bali, Medan, Palembang, dan kota-kota besar lainnya di seluruh Indonesia. Hadir dengan desain modern, fitur lengkap, dan harga terjangkau untuk kebutuhan bisnis Anda!"
                 </p>
             </div>
 
-            <div>
-                <img src="https://i.ibb.co/6g6qK7B/laptop2.jpg" class="rounded-xl shadow-lg w-full" />
-            </div>
-
         </div>
-    </section>
-
-    <section class="bg-custom-darkblue text-white py-20 relative overflow-hidden" style="background: linear-gradient(357deg,rgba(48, 45, 207, 1) 0%, rgba(12, 12, 128, 1) 0%, rgba(59, 59, 247, 1) 100%);">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-
-                <div class="order-2 lg:order-1 flex justify-center lg:justify-start">
-                    <img src="https://i.ibb.co/T4XyYVw/Capture-mockup.png" alt="Web Development Illustration" class="w-full max-w-lg h-auto" />
-                </div>
-
-                <div class="order-1 lg:order-2 text-center lg:text-left space-y-4 pt-10 lg:pt-0">
-                    <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">
-                        VOXELIGHT STUDIO
-                    </h2>
-                    <p class="text-lg font-light leading-relaxed">
-                        "Jasa pembuatan website profesional yang melayani area Jakarta, Surabaya, Sidoarjo, Bandung, Malang, Depok, Bekasi, Tangerang, Bali, Medan, Palembang, dan kota-kota besar lainnya di seluruh Indonesia. Hadir dengan desain modern, fitur lengkap, dan harga terjangkau untuk kebutuhan bisnis Anda!"
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
+    </div>
+</section>
 
     <section class="bg-gray-50 py-20">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+    <div class="max-w-7xl mx-auto px-6">
+        <div id="profil-content" class="grid grid-cols-1 lg:grid-cols-2 gap-16">
 
-                <div>
-                    <h4 class="text-sm font-semibold text-blue-600 mb-2">Profil Perusahaan</h4>
-                    <h3 class="text-4xl font-light mb-8">VOXELIGHT STUDIO</h3>
+            <div id="profil-data">
+                <h4 class="text-sm font-semibold text-blue-600 mb-2">Profil Perusahaan</h4>
+                <h3 class="text-4xl font-light mb-8">VOXELIGHT STUDIO</h3>
 
-                    <div class="space-y-4">
-                        <div>
-                            <p class="text-gray-900 font-medium">Nama Perusahaan: VOXELIGHT</p>
-                            <hr class="border-gray-300 mt-2">
-                        </div>
-
-                        <div>
-                            <p class="text-gray-900 font-medium">Bidang Usaha: Jasa Pembuatan Website</p>
-                            <hr class="border-gray-300 mt-2">
-                        </div>
-
-                        <div>
-                            <p class="text-gray-900 font-medium">Berdiri Sejak: Juni 2024</p>
-                            <hr class="border-gray-300 mt-2">
-                        </div>
-
-                        <div>
-                            <p class="text-gray-900 font-medium">Jumlah Pelanggan: 1.000 Pelanggan Dalam 6 Bulan Pertama</p>
-                            <hr class="border-gray-300 mt-2">
-                        </div>
+                <div class="space-y-4">
+                    <div class="profil-item">
+                        <p class="text-gray-900 font-medium">Nama Perusahaan: VOXELIGHT</p>
+                        <hr class="border-gray-300 mt-2">
                     </div>
-                </div>
 
-                <div>
-                    <h3 class="text-4xl font-normal mb-6">Tentang VOXELIGHT STUDIO</h3>
-                    <p class="text-gray-700 leading-relaxed mb-4">
-                        VOXELIGHT STUDIO adalah sebuah software house berskala UMKM yang berfokus pada layanan
-                        pembuatan website dan aplikasi custom sesuai kebutuhan klien. Kami membantu berbagai jenis
-                        sektor — mulai dari sekolah, perusahaan, UKM, hingga bisnis jual-beli dan layanan jasa lainnya
-                        — untuk memiliki solusi digital yang modern, fungsional, dan mudah digunakan.
-
-                    </p>
-                    <p class="text-gray-700 leading-relaxed">
-                        Dengan mengutamakan kualitas, detail, serta tampilan yang clean dan profesional, Voxelight Studio
-                        siap menjadi partner teknologi yang dapat diandalkan untuk mendukung perkembangan dan efisiensi bisnis Anda.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="keunggulan" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center mb-12">
-                <h2 class="text-4xl md:text-5xl font-extrabold">Keunggulan Kami</h2>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
-                <div class="p-6 h-full rounded-xl shadow-xl border-0 text-white"
-                    style="background: linear-gradient(135deg, #3753e1, #1e3bb3);">
-                    <div class="flex items-start">
-                        <i class="bi bi-lightning-charge-fill text-3xl p-3 rounded-full mr-4" style="background-color: rgba(255, 255, 255, 0.1);"></i>
-                        <div>
-                            <h3 class="text-xl font-bold">Cepat & Profesional</h3>
-                            <p class="mt-2 text-sm">Pengembangan website sesuai kebutuhan dalam waktu yang efisien.</p>
-                        </div>
+                    <div class="profil-item">
+                        <p class="text-gray-900 font-medium">Bidang Usaha: Jasa Pembuatan Website</p>
+                        <hr class="border-gray-300 mt-2">
                     </div>
-                </div>
 
-                <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200">
-                    <div class="flex items-start">
-                        <i class="bi bi-tags-fill text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
-                        <div>
-                            <h3 class="text-xl font-bold">Harga Transparan</h3>
-                            <p class="mt-2 text-sm text-gray-700">Solusi terbaik dengan harga yang kompetitif.</p>
-                        </div>
+                    <div class="profil-item">
+                        <p class="text-gray-900 font-medium">Berdiri Sejak: Juni 2024</p>
+                        <hr class="border-gray-300 mt-2">
                     </div>
-                </div>
 
-                <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200">
-                    <div class="flex items-start">
-                        <i class="bi bi-bag-check-fill text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
-                        <div>
-                            <h3 class="text-xl font-bold">Bayar Setelah Jadi</h3>
-                            <p class="mt-2 text-sm text-gray-700">Pembayaran hanya dilakukan setelah website Anda selesai dan siap digunakan.</p>
-                        </div>
+                    <div class="profil-item">
+                        <p class="text-gray-900 font-medium">Jumlah Pelanggan: 1.000 Pelanggan Dalam 6 Bulan Pertama</p>
+                        <hr class="border-gray-300 mt-2">
                     </div>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-5xl mx-auto">
-                <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200">
-                    <div class="flex items-start">
-                        <i class="bi bi-headset text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
-                        <div>
-                            <h3 class="text-xl font-bold">Dukungan Pelanggan 24/7</h3>
-                            <p class="mt-2 text-sm text-gray-700">Selalu siap membantu Anda kapan pun dibutuhkan.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200">
-                    <div class="flex items-start">
-                        <i class="bi bi-globe-asia-australia text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
-                        <div>
-                            <h3 class="text-xl font-bold">Cakupan Nasional</h3>
-                            <p class="mt-2 text-sm text-gray-700">Melayani pelanggan dari kota-kota besar seperti Jakarta, Surabaya, Bandung, hingga Bali dan Medan.</p>
-                        </div>
-                    </div>
-                </div>
+            <div id="profil-text">
+                <h3 class="text-4xl font-normal mb-6">Tentang VOXELIGHT STUDIO</h3>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    VOXELIGHT STUDIO adalah sebuah software house berskala UMKM...
+                </p>
+                <p class="text-gray-700 leading-relaxed">
+                    Dengan mengutamakan kualitas, detail, serta tampilan yang clean...
+                </p>
             </div>
 
         </div>
-    </section>
+    </div>
+</section>
+
+<section id="keunggulan" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+            <h2 id="keunggulan-title" class="text-4xl md:text-5xl font-extrabold">Keunggulan Kami</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            <div class="p-6 h-full rounded-xl shadow-xl border-0 text-white keunggulan-card"
+                style="background: linear-gradient(135deg, #3753e1, #1e3bb3);">
+                <div class="flex items-start">
+                    <i class="bi bi-lightning-charge-fill text-3xl p-3 rounded-full mr-4" style="background-color: rgba(255, 255, 255, 0.1);"></i>
+                    <div>
+                        <h3 class="text-xl font-bold">Cepat & Profesional</h3>
+                        <p class="mt-2 text-sm">Pengembangan website sesuai kebutuhan dalam waktu yang efisien.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200 keunggulan-card">
+                <div class="flex items-start">
+                    <i class="bi bi-tags-fill text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
+                    <div>
+                        <h3 class="text-xl font-bold">Harga Transparan</h3>
+                        <p class="mt-2 text-sm text-gray-700">Solusi terbaik dengan harga yang kompetitif.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200 keunggulan-card">
+                <div class="flex items-start">
+                    <i class="bi bi-bag-check-fill text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
+                    <div>
+                        <h3 class="text-xl font-bold">Bayar Setelah Jadi</h3>
+                        <p class="mt-2 text-sm text-gray-700">Pembayaran hanya dilakukan setelah website Anda selesai dan siap digunakan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-5xl mx-auto">
+            <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200 keunggulan-card">
+                <div class="flex items-start">
+                    <i class="bi bi-headset text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
+                    <div>
+                        <h3 class="text-xl font-bold">Dukungan Pelanggan 24/7</h3>
+                        <p class="mt-2 text-sm text-gray-700">Selalu siap membantu Anda kapan pun dibutuhkan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 h-full bg-gray-100 rounded-xl border border-gray-200 keunggulan-card">
+                <div class="flex items-start">
+                    <i class="bi bi-globe-asia-australia text-3xl p-3 rounded-full mr-4 text-gray-700" style="background-color: #e9ecef;"></i>
+                    <div>
+                        <h3 class="text-xl font-bold">Cakupan Nasional</h3>
+                        <p class="mt-2 text-sm text-gray-700">Melayani pelanggan dari kota-kota besar seperti Jakarta, Surabaya, Bandung, hingga Bali dan Medan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
 
     <section id="visi-misi" class="text-white py-16 relative overflow-hidden rounded-2xl" style="background: linear-gradient(357deg,rgba(48, 45, 207, 1) 0%, rgba(12, 12, 128, 1) 0%, rgba(59, 59, 247, 1) 100%);">
         <div class="max-w-7xl mx-auto px-6 visi">
@@ -281,32 +260,32 @@
                 <div class="p-6 bg-white/10 rounded-xl shadow-lg">
                     <h3 class="text-3xl font-bold mb-4 border-b border-white/30 pb-2">Visi</h3>
                     <p class="text-xl font-light leading-relaxed">
-                        Menjadi mitra **terpercaya** dalam memberikan solusi digital terbaik yang membantu **transformasi bisnis** di seluruh Indonesia.
+                        Menjadi mitra terpercaya dalam memberikan solusi digital terbaik yang membantu transformasi bisnis di seluruh Indonesia.
                     </p>
                 </div>
                 <div class="p-6 bg-white/10 rounded-xl shadow-lg">
                     <h3 class="text-3xl font-bold mb-4 border-b border-white/30 pb-2">Misi</h3>
                     <ul class="list-disc list-outside space-y-3 pl-5">
                         <li class="text-base font-light">
-                            Menyediakan layanan pembuatan **website dan aplikasi custom** yang sesuai kebutuhan klien, dengan fokus pada fungsionalitas dan kemudahan penggunaan.
+                            Menyediakan layanan pembuatan website dan aplikasi custom yang sesuai kebutuhan klien, dengan fokus pada fungsionalitas dan kemudahan penggunaan.
                         </li>
                         <li class="text-base font-light">
-                            Menerapkan standar **desain yang modern, bersih, dan responsif** untuk memastikan setiap produk tampil profesional di semua perangkat.
+                            Menerapkan standar desain yang modern, bersih, dan responsif untuk memastikan setiap produk tampil profesional di semua perangkat.
                         </li>
                         <li class="text-base font-light">
-                            Memberikan proses pengembangan yang **transparan, cepat, dan efisien**.
+                            Memberikan proses pengembangan yang transparan, cepat, dan efisien.
                         </li>
                         <li class="text-base font-light">
-                            Mendukung **UMKM, sekolah, dan organisasi lokal** untuk *go-digital* melalui layanan yang terjangkau dan dapat disesuaikan.
+                            Mendukung UMKM, sekolah, dan organisasi lokal untuk go-digital melalui layanan yang terjangkau dan dapat disesuaikan.
                         </li>
                         <li class="text-base font-light">
-                            Menjaga kualitas layanan melalui **peningkatan *skill* tim** secara berkelanjutan dalam teknologi terbaru.
+                            Menjaga kualitas layanan melalui peningkatan skill tim secara berkelanjutan dalam teknologi terbaru.
                         </li>
                         <li class="text-base font-light">
-                            Membangun **hubungan jangka panjang** dengan klien melalui komunikasi yang baik dan pelayanan ramah.
+                            Membangun hubungan jangka panjang dengan klien melalui komunikasi yang baik dan pelayanan ramah.
                         </li>
                         <li class="text-base font-light">
-                            Menyediakan layanan **pemeliharaan (*maintenance*) dan dukungan teknis** yang responsif.
+                            Menyediakan layanan pemeliharaan (maintenance) dan dukungan teknis yang responsif.
                         </li>
                     </ul>
                 </div>
@@ -329,7 +308,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
                     </svg>
                     <h3 class="text-xl font-bold mb-2 text-gray-900">Kode Bersih & Terbaik</h3>
-                    <p class="text-sm font-light text-gray-600">Kami memastikan kode yang **rapi** dan **terstruktur** untuk performa cepat dan pemeliharaan mudah.</p>
+                    <p class="text-sm font-light text-gray-600">Kami memastikan kode yang rapi dan terstruktur untuk performa cepat dan pemeliharaan mudah.</p>
                 </div>
 
                 <div class="p-6 bg-gray-100 rounded-xl shadow-md flex flex-col items-center text-center border-t-4 border-blue-600">
@@ -337,7 +316,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-1.25-3M3 17h18M6 10h12M3 14h18m-6-4h.01M12 7h.01M6 7h.01M18 7h.01"></path>
                     </svg>
                     <h3 class="text-xl font-bold mb-2 text-gray-900">Desain Responsif</h3>
-                    <p class="text-sm font-light text-gray-600">Produk Anda akan terlihat **sempurna** di semua perangkat, mulai dari ponsel hingga desktop.</p>
+                    <p class="text-sm font-light text-gray-600">Produk Anda akan terlihat sempurna di semua perangkat, mulai dari ponsel hingga desktop.</p>
                 </div>
 
                 <div class="p-6 bg-gray-100 rounded-xl shadow-md flex flex-col items-center text-center border-t-4 border-blue-600">
@@ -345,7 +324,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
                     </svg>
                     <h3 class="text-xl font-bold mb-2 text-gray-900">Dukungan Responsif</h3>
-                    <p class="text-sm font-light text-gray-600">Kami menyediakan **dukungan teknis** yang cepat dan **ramah** untuk setiap masalah pasca-peluncuran.</p>
+                    <p class="text-sm font-light text-gray-600">Kami menyediakan dukungan teknis yang cepat dan ramah untuk setiap masalah pasca-peluncuran.</p>
                 </div>
 
                 <div class="p-6 bg-gray-100 rounded-xl shadow-md flex flex-col items-center text-center border-t-4 border-blue-600">
@@ -353,7 +332,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path>
                     </svg>
                     <h3 class="text-xl font-bold mb-2 text-gray-900">Solusi Efisien Biaya</h3>
-                    <p class="text-sm font-light text-gray-600">Kami menawarkan layanan **berkualitas tinggi** dengan harga yang **kompetitif** dan **transparan**.</p>
+                    <p class="text-sm font-light text-gray-600">Kami menawarkan layanan berkualitas tinggi dengan harga yang kompetitif dan transparan.</p>
                 </div>
 
             </div>
@@ -574,7 +553,7 @@
                         </div>
                         <div>
                             <h3 class="text-lg font-bold text-gray-900 mb-2">Desain Modern</h3>
-                            <p class="text-sm text-gray-600">Website Anda akan menggunakan desain modern dan teknologi terbaru untuk menjaga kesan profesional dan *up-to-date*.</p>
+                            <p class="text-sm text-gray-600">Website Anda akan menggunakan desain modern dan teknologi terbaru untuk menjaga kesan profesional dan up-to-date.</p>
                         </div>
                     </div>
                 </div>
@@ -678,7 +657,7 @@
                         Let's Build Your <span class="text-amber-500">Application</span> Today!
                     </h2>
                     <p class="text-base text-blue-200 mb-8">
-                        Hubungi kami sekarang untuk **konsultasi GRATIS** dan mulai perjalanan Anda menuju solusi digital yang luar biasa.
+                        Hubungi kami sekarang untuk konsultasi GRATIS dan mulai perjalanan Anda menuju solusi digital yang luar biasa.
                     </p>
 
                     <button class="bg-amber-500 text-blue-900 font-extrabold py-3 px-8 rounded-lg shadow-xl hover:bg-amber-600 transition duration-300 transform hover:scale-[1.02]">
@@ -761,62 +740,7 @@
             </div>
         </div>
     </section>
-
-    <footer class="bg-[#0D1B68] text-white py-5">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6 mt-5">
-
-            <div>
-                <img src="https://i.ibb.co/Bw2vzpW/logo.png" class="h-16 mb-1" />
-                <h3 class="font-semibold text-lg mb-3">Kontak Kami</h3>
-
-                <p class="flex items-center mb-2 text-sm">
-                    <i class="bi bi-telephone-fill mr-2"></i> +62 812-3456-7890
-                </p>
-                <p class="flex items-center mb-2 text-sm">
-                    <i class="bi bi-envelope-fill mr-2"></i> support@voxelightstudio.com
-                </p>
-                <p class="flex items-center text-sm">
-                    <i class="bi bi-geo-alt-fill mr-2"></i> Jakarta, Indonesia
-                </p>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Layanan</h3>
-                <ul class="space-y-2 text-sm text-gray-200">
-                    <li>Jasa Pembuatan Website</li>
-                    <li>SEO Optimization</li>
-                    <li>Branding Design</li>
-                    <li>Management Iklan</li>
-                </ul>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Paket Website</h3>
-                <ul class="space-y-2 text-sm text-gray-200">
-                    <li>Paket Silver</li>
-                    <li>Paket Gold</li>
-                    <li>Paket Platinum</li>
-                    <li>Paket Custom</li>
-                </ul>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Ikuti Kami</h3>
-                <div class="flex space-x-4 text-2xl">
-                    <i class="bi bi-facebook cursor-pointer hover:text-blue-300"></i>
-                    <i class="bi bi-instagram cursor-pointer hover:text-pink-300"></i>
-                    <i class="bi bi-tiktok cursor-pointer hover:text-gray-300"></i>
-                    <i class="bi bi-youtube cursor-pointer hover:text-red-400"></i>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="text-center text-sm text-gray-300 mt-10 pt-6 border-t border-gray-600">
-            © 2025 VOXELIGHT STUDIO — All Rights Reserved.
-        </div>
-    </footer>
-
+    @endsection
 </body>
 
 </html>

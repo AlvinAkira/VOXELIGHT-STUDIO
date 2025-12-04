@@ -14,3 +14,12 @@ Route::get('/kontak', function () {
 Route::get('/layananweb', function () {
     return view('layananweb');
 })->name('layananweb');
+Route::get('portofoilo', function (){
+    return view('portofolio');
+})->name('portofolio');
+Route::get('seo', function (){
+    return view('seo');
+})->name('seo');
+Route::get('apk', function (){
+    return view('apk');
+})->name('apk');

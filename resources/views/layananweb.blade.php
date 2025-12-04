@@ -21,59 +21,40 @@
         }
     </script>
 </head>
-
+@extends('layouts.app')
+@section('content')
 <body class="bg-white text-gray-900">
-
-    <header class="fixed top-0 w-full bg-white shadow z-50">
-        <div class="max-w-7xl mx-auto flex items-center justify-between py-3 px-6">
-            <img src="https://i.ibb.co/Bw2vzpW/logo.png" class="h-10" />
-
-            <nav class="hidden md:flex space-x-8 text-sm font-medium">
-                <a href="{{ route('home') }}" >Home</a>
-                <a href="{{ route('tentang') }}">Tentang Kami</a>
-                <a href="{{ route('layananweb') }}"class="text-blue-700">Layanan</a>
-                <a href="#">Portofolio</a>
-                <a href="#">Blog</a>
-                <a href="{{ route('kontak') }}">Kontak</a>
-            </nav>
-
-            <i class="bi bi-search text-xl text-gray-700"></i>
-        </div>
-    </header>
-
-    <div class="h-24"></div>
-
-        <!-- =========================================
+    <!-- =========================================
         HERO SECTION – Jasa Pembuatan Website Profesional
         ========================================= -->
-    <section class="py-5 py-md-5" 
-    style="padding-top: 4rem; padding-bottom: 4rem; background: #f5f7fc;">
-    <div class="container" 
-        style="max-width: 1280px; padding-left: 4rem; padding-right: 1.5rem;">
+    <section class="py-5 py-md-5 "
+        style="padding-top: 4rem; padding-bottom: 4rem; background: #f5f7fc;">
+        <div class="container"
+            style="max-width: 1280px; padding-left: 4rem; padding-right: 1.5rem;">
 
-        <!-- HEADER SECTION -->
-        <div class="mb-5 mb-md-5">
-            <h1 class="fw-bold text-dark mb-3" 
-                style="font-size: 2.5rem; line-height: 1.2;">
-                Jasa Pembuatan Website <br> Profesional
-            </h1>
+            <!-- HEADER SECTION -->
+            <div class="mb-5 mb-md-5">
+                <h1 class="fw-bold text-dark mb-3"
+                    style="font-size: 2.5rem; line-height: 1.2;">
+                    Jasa Pembuatan Website <br> Profesional
+                </h1>
 
-            <p class="text-muted" 
-               style="max-width: 600px; font-size: 0.95rem; line-height: 1.7;">
-                Jasa pembuatan website profesional yang melayani area Jakarta, Surabaya,
-                Sidoarjo, Bandung, Malang, Depok, Bekasi, Tangerang, Bali, Medan, Palembang,
-                dan kota-kota besar lainnya di seluruh Indonesia. Hadir dengan desain modern,
-                fitur lengkap, dan harga terjangkau untuk kebutuhan bisnis Anda.
-            </p>
-        </div>
+                <p class="text-muted"
+                    style="max-width: 600px; font-size: 0.95rem; line-height: 1.7;">
+                    Jasa pembuatan website profesional yang melayani area Jakarta, Surabaya,
+                    Sidoarjo, Bandung, Malang, Depok, Bekasi, Tangerang, Bali, Medan, Palembang,
+                    dan kota-kota besar lainnya di seluruh Indonesia. Hadir dengan desain modern,
+                    fitur lengkap, dan harga terjangkau untuk kebutuhan bisnis Anda.
+                </p>
+            </div>
 
-        <div class="row align-items-center justify-content-between">
+            <div class="row align-items-center justify-content-between">
 
-            <!-- LEFT SIDE (TEXT + BUTTON) -->
-           <div class="col-lg-4 text-lg-end text-start mt-3 mt-lg-0 pt-1">
+                <!-- LEFT SIDE (TEXT + BUTTON) -->
+                <div class="col-lg-4 text-lg-end text-start mt-3 mt-lg-0 pt-1">
                     <a href="#"
-                       class="px-4 py-2 rounded-lg text-white fw-semibold shadow d-inline-block"
-                       style="
+                        class="px-4 py-2 rounded-lg text-white fw-semibold shadow d-inline-block"
+                        style="
                             background: linear-gradient(135deg, #003cff, #001b99);
                             font-size:1rem;
                             transition:0.25s;
@@ -83,19 +64,10 @@
                         START NOW
                     </a>
                 </div>
-
-            
-
+            </div>
         </div>
-
-    </div>
     </section>
 
-
-    
-
-
-    
     <section id="paket-website-baru" class="bg-gray-50 py-16">
         <div class="max-w-7xl mx-auto px-6">
 
@@ -334,17 +306,15 @@
     </section>
 
     <section class="py-5" style="background:#f5f7fc;">
-    <div class="container max-w-7xl mx-auto px-4 pt-10 pb-10" style="max-width:1280px;">
+        <div class="container max-w-7xl mx-auto px-4 pt-10 pb-10" style="max-width:1280px;">
 
-        <div class="bg-white p-5 p-md-5 shadow-sm"
-             style="
+            <div class="bg-white p-5 p-md-5 shadow-sm"
+                style="
                 border-radius: 22px;
                 position: relative;
-                overflow: hidden;
-             ">
-            
-            <!-- BACKGROUND CIRCLES -->
-            <div style="
+                overflow: hidden;">
+                <!-- BACKGROUND CIRCLES -->
+                <div style="
                 position:absolute; 
                 top:0; 
                 right:-120px; 
@@ -352,107 +322,46 @@
                 height:520px; 
                 background: radial-gradient(circle at center, transparent 35%, #eef2f7 36%, transparent 37%);
                 background-size: 160px 160px;
-                opacity:0.7;
-             ">
-            </div>
-
-            <div class="row align-items-center justify-content-between position-relative">
-
-                <!-- TEXT LEFT -->
-                <div class="col-lg-8 mb-4">
-                    <h2 class="fw-bold text-dark mb-3"
-                        style="font-size:2.4rem; line-height:1.25;">
-                        Percayakan kebutuhan digital Anda pada
-                        <br>
-                        <span style="color:#FFD400; font-weight:700;">VOXE</span><span style="color:#003CFF; font-weight:700;">LIGHT</span>
-                        <span style="color:#000; font-weight:700;">STUDIO</span>
-                    </h2>
-
-                    <p class="text-muted"
-                       style="font-size:1rem; max-width:1000px;">
-                        Bersama-sama kita wujudkan website impian Anda dengan desain modern dan performa terbaik!
-                    </p>
+                opacity:0.7;">
                 </div>
 
-                <!-- BUTTON RIGHT -->
-                <div class="col-lg-4 text-lg-end text-start mt-3 mt-lg-0 pt-1">
-                    <a href="#"
-                       class="px-4 py-2 rounded-lg text-white fw-semibold shadow d-inline-block"
-                       style="
+                <div class="row align-items-center justify-content-between position-relative">
+
+                    <!-- TEXT LEFT -->
+                    <div class="col-lg-8 mb-4">
+                        <h2 class="fw-bold text-dark mb-3"
+                            style="font-size:2.4rem; line-height:1.25;">
+                            Percayakan kebutuhan digital Anda pada
+                            <br>
+                            <span style="color:#FFD400; font-weight:700;">VOXE</span><span style="color:#003CFF; font-weight:700;">LIGHT</span>
+                            <span style="color:#000; font-weight:700;">STUDIO</span>
+                        </h2>
+
+                        <p class="text-muted"
+                            style="font-size:1rem; max-width:1000px;">
+                            Bersama-sama kita wujudkan website impian Anda dengan desain modern dan performa terbaik!
+                        </p>
+                    </div>
+
+                    <!-- BUTTON RIGHT -->
+                    <div class="col-lg-4 text-lg-end text-start mt-3 mt-lg-0 pt-1">
+                        <a href="#"
+                            class="px-4 py-2 rounded-lg text-white fw-semibold shadow d-inline-block"
+                            style="
                             background: linear-gradient(135deg, #003cff, #001b99);
                             font-size:1rem;
-                            transition:0.25s;
-                        "
-                        onmouseover="this.style.opacity='0.85'"
-                        onmouseout="this.style.opacity='1'">
-                        START NOW
-                    </a>
-                </div>
+                            transition:0.25s;"
+                            onmouseover="this.style.opacity='0.85'"
+                            onmouseout="this.style.opacity='1'">
+                            START NOW
+                        </a>
+                    </div>
 
+                </div>
             </div>
         </div>
-
-    </div>
     </section>
-
-
-
-
-    <footer class="bg-[#0D1B68] text-white py-5">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6 mt-5">
-
-            <div>
-                <img src="https://i.ibb.co/Bw2vzpW/logo.png" class="h-16 mb-1" />
-                <h3 class="font-semibold text-lg mb-3">Kontak Kami</h3>
-
-                <p class="flex items-center mb-2 text-sm">
-                    <i class="bi bi-telephone-fill mr-2"></i> +62 812-3456-7890
-                </p>
-                <p class="flex items-center mb-2 text-sm">
-                    <i class="bi bi-envelope-fill mr-2"></i> support@voxelightstudio.com
-                </p>
-                <p class="flex items-center text-sm">
-                    <i class="bi bi-geo-alt-fill mr-2"></i> Jakarta, Indonesia
-                </p>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Layanan</h3>
-                <ul class="space-y-2 text-sm text-gray-200">
-                    <li>Jasa Pembuatan Website</li>
-                    <li>SEO Optimization</li>
-                    <li>Branding Design</li>
-                    <li>Management Iklan</li>
-                </ul>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Paket Website</h3>
-                <ul class="space-y-2 text-sm text-gray-200">
-                    <li>Paket Silver</li>
-                    <li>Paket Gold</li>
-                    <li>Paket Platinum</li>
-                    <li>Paket Custom</li>
-                </ul>
-            </div>
-
-            <div>
-                <h3 class="font-semibold text-lg mb-3">Ikuti Kami</h3>
-                <div class="flex space-x-4 text-2xl">
-                    <i class="bi bi-facebook cursor-pointer hover:text-blue-300"></i>
-                    <i class="bi bi-instagram cursor-pointer hover:text-pink-300"></i>
-                    <i class="bi bi-tiktok cursor-pointer hover:text-gray-300"></i>
-                    <i class="bi bi-youtube cursor-pointer hover:text-red-400"></i>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="text-center text-sm text-gray-300 mt-10 pt-6 border-t border-gray-600">
-            © 2025 VOXELIGHT STUDIO — All Rights Reserved.
-        </div>
-    </footer>
-
+@endsection
 </body>
 
 </html>
