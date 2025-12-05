@@ -10,7 +10,8 @@
                 
                 <div class="max-w-3xl text-center md:text-left mb-8 md:mb-0">
                     <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 leading-snug">
-                        Percayakan kebutuhan digital Anda pada <span class="text-blue-700">PT Eksa Digital Agency</span>
+                        Percayakan kebutuhan digital Anda pada <span style="color:#FFD400; font-weight:700;">VOXE</span><span style="color:#003CFF; font-weight:700;">LIGHT</span>
+                            <span style="color:#000; font-weight:700;">STUDIO</span>
                     </h2>
                     <p class="text-lg text-gray-600 mt-3">
                         Bersama kami, wujudkan ide Anda menjadi solusi digital yang luar biasa.

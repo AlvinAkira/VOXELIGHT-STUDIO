@@ -5,12 +5,13 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
 
             <div class="order-2 lg:order-1 flex justify-center lg:justify-start">
-                <img src="https://i.ibb.co/T4XyYVw/Capture-mockup.png" alt="Web Development Illustration" class="w-full max-w-lg h-auto" />
+                <img src="images/logobgg.png" alt="" class="w-full max-w-lg h-auto" />
             </div>
 
             <div class="order-1 lg:order-2 text-center lg:text-left space-y-4 pt-10 lg:pt-0">
                 <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">
-                    VOXELIGHT STUDIO
+                    <span style="color:#FFD400; font-weight:700;">VOXE</span><span style="color:#11111; font-weight:700;">LIGHT</span>
+                            <span style="color:#000; font-weight:700;">STUDIO</span>
                 </h2>
                 <p class="text-lg font-light leading-relaxed">
                     "Jasa pembuatan website profesional yang melayani area Jakarta, Surabaya, Sidoarjo, Bandung, Malang, Depok, Bekasi, Tangerang, Bali, Medan, Palembang, dan kota-kota besar lainnya di seluruh Indonesia. Hadir dengan desain modern, fitur lengkap, dan harga terjangkau untuk kebutuhan bisnis Anda!"

@@ -12,7 +12,8 @@
                 </h1>
                 
                 <p class="text-lg text-gray-700 mb-8 max-w-lg">
-                    PT EDA menawarkan <strong class="text-blue-700">Layanan SEO Bergaransi</strong> untuk memastikan website Anda tidak hanya ditemukan, tetapi juga tampil di posisi teratas mesin pencari!
+                   <span style="color:#FFD400; font-weight:700;">VOXE</span><span style="color:#003CFF; font-weight:700;">LIGHT</span>
+                            <span style="color:#000; font-weight:700;">STUDIO</span> menawarkan <strong class="text-blue-700">Layanan SEO Bergaransi</strong> untuk memastikan website Anda tidak hanya ditemukan, tetapi juga tampil di posisi teratas mesin pencari!
                 </p>
 
                 <a href="#" class="inline-block bg-blue-900 text-white font-semibold py-4 px-12 rounded-lg shadow-xl hover:bg-blue-800 transition duration-300 transform hover:scale-[1.02] text-lg">
@@ -44,11 +45,11 @@
 
             <div class="bg-white rounded-xl p-8 shadow-xl transition duration-300 hover:shadow-2xl flex flex-col h-full">
                 
-                <h2 class="text-xl font-bold text-gray-900 mb-4 text-center">SEO Bergaransi (PT EDA)</h2>
+                <h2 class="text-xl font-bold text-gray-900 mb-4 text-center">SEO Bergaransi</h2>
 
                 <div class="bg-gray-50 rounded-lg p-6 mb-6 flex-grow">
                     <ul class="text-sm text-gray-600 space-y-3 list-disc list-inside">
-                        <li>SEO Website bahasa Indonesia yang dibuat oleh PT. Eksa Digital Agency Rp9.900.000,- (garansi kontrak SEO minimal 1 tahun)</li>
+                        <li>SEO Website bahasa Indonesia yang dibuat oleh Voxelight Studio Rp9.900.000,- (garansi kontrak SEO minimal 1 tahun)</li>
                         <li>SEO Website bahasa Inggris yang dibuat oleh PT. Eksa Digital Agency Rp12.900.000,- (garansi kontrak SEO minimal 1 tahun)</li>
                     </ul>
                 </div>
@@ -63,7 +64,7 @@
 
             <div class="bg-white rounded-xl p-8 shadow-xl transition duration-300 hover:shadow-2xl flex flex-col h-full">
                 
-                <h2 class="text-xl font-bold text-gray-900 mb-4 text-center">SEO (Website Luar PT EDA)</h2>
+                <h2 class="text-xl font-bold text-gray-900 mb-4 text-center">SEO (Website luar VL Studio)</h2>
 
                 <div class="bg-gray-50 rounded-lg p-6 mb-6 flex-grow">
                     <ul class="text-sm text-gray-600 space-y-3 list-disc list-inside">

@@ -36,7 +36,7 @@
     <!-- HEADER/NAVBAR -->
     <header id="main-navbar" class="fixed top-0 w-full bg-white shadow z-50 transition duration-300">
         <div class="max-w-7xl mx-auto flex items-center justify-between py-3 px-6">
-            <img src="images/logo.png" class="h-12" alt="Voxelight Logo" />
+            <img src="images/logobgg.png" class="h-12" alt="Voxelight Logo" />
 
             <nav class="hidden md:flex space-x-8 text-sm font-medium">
 
@@ -148,7 +148,7 @@
         <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6">
 
             <div>
-                <img src="images/logobg.png" class="h-20 mb-4" alt="Logo Voxelight" />
+                <img src="images/logof.png" class="h-20 mb-4" alt="Logo Voxelight" />
                 <h3 class="font-semibold text-lg mb-3">Kontak Kami</h3>
 
                 <p class="flex items-center mb-2 text-sm text-gray-300">
@@ -219,7 +219,7 @@
 
         </div>
 
-        <div class="text-center text-sm text-gray-400 mt-10 pt-6 border-t border-gray-700">
+        <div class="text-center text-sm text-gray-400 mt-10 pt-9 border-t border-gray-700">
             &copy; 2025 VOXELIGHT STUDIO — All Rights Reserved.
         </div>
     </footer>
